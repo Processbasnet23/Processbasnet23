@@ -8,7 +8,7 @@ I'm using this GitHub to keep my labs and projects in one place, mostly things I
 
 ## Projects
 
-- **[AI cyber defence: attack, detect, secure](https://github.com/Processbasnet23/ai-cyber-defence-htg)** - three linked projects on one fictional company. A GPT-2 phishing simulation with built-in safeguards, an ML intrusion detection system on NSL-KDD, and a secured AI chatbot that I attacked with prompt injection, model inversion and data poisoning, then audited against the OWASP Top 10 for LLMs. High Distinction.
+- **[AI cyber defence: attack, detect, secure](https://github.com/Processbasnet23/ai-cyber-defence-htg)** - three linked projects on one fictional company. A GPT-2 phishing simulation with built-in safeguards, an ML intrusion detection system on NSL-KDD, and a secured AI chatbot that I attacked with prompt injection, model inversion and data poisoning, then audited against the OWASP Top 10 for LLMs. Distinction.
 - **[Two-office VoIP network](https://github.com/Processbasnet23/two-office-voip-network)** - Cisco Packet Tracer build with Call Manager Express, voice/data VLANs, DHCP, a site-to-site IPsec VPN and QoS for voice. Includes the router configs, screenshots and the problems I had to fix.
 - **[SmartPropGuide dashboard](https://github.com/Processbasnet23/smartpropguide-dashboard)** - 12-week consulting project for a real client, where I was Group Leader and Scrum Master. Our team of five built a Looker Studio dashboard and a Python suburb growth forecast, and I ran the sprints, the Trello board and all client meetings.
 
