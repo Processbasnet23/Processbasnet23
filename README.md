@@ -9,6 +9,7 @@ I'm using this GitHub to keep my labs and projects in one place, mostly things I
 ## Projects
 
 - **[Two-office VoIP network](https://github.com/Processbasnet23/two-office-voip-network)** - Cisco Packet Tracer build with Call Manager Express, voice/data VLANs, DHCP, a site-to-site IPsec VPN and QoS for voice. Includes the router configs, screenshots and the problems I had to fix.
+- **[SmartPropGuide dashboard](https://github.com/Processbasnet23/smartpropguide-dashboard)** - 12-week consulting project for a real client, where I was Group Leader and Scrum Master. Our team of five built a Looker Studio dashboard and a Python suburb growth forecast, and I ran the sprints, the Trello board and all client meetings.
 
 ## What I've worked with
 
@@ -19,6 +20,7 @@ I'm using this GitHub to keep my labs and projects in one place, mostly things I
 - Backups with Veeam, iDrive and Office 365 Backup
 - PowerShell and Python
 - Freshdesk, RMM tools, 3CX
+- Scrum, Trello, Google Looker Studio
 
 ## Certifications
 
